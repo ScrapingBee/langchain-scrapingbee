@@ -985,7 +985,7 @@ class WalmartSearchTool(BaseTool):
         - "device": "desktop" / "mobile" / "tablet" - Device type to simulate for the request (default: desktop).
         - "domain": "com" - Optional Walmart domain for localization.
         - "fulfillment_speed": "today" / "tomorrow" / "2_days" / "anytime" - Filter results by delivery speed.
-        - "fulfillment_type": "in_store" - Filter results to show only items available for in-store pickup. Currently returns a server error (500); avoid until fixed.
+        - "fulfillment_type": "in_store" / "delivery" - Filter results to show only items available for in-store pickup (requires store_id) or delivery (requires delivery_zip).
         - "light_request": true/false - Perform a light, faster request. Set to false to force a full JavaScript render which may yield more data (default: true).
         - "max_price": integer - Filter results by a maximum price.
         - "min_price": integer - Filter results by a minimum price.
